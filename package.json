@@ -1,0 +1,35 @@
+{
+  "name": "london-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev":   "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint":  "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next":                   "^16.2.2",
+    "react":                  "^19.0.0",
+    "react-dom":              "^19.0.0",
+    "@supabase/supabase-js":  "^2.49.4",
+    "@supabase/ssr":          "^0.6.1",
+    "openai":                 "^4.98.0",
+    "stripe":                 "^17.7.0",
+    "zod":                    "^3.24.2",
+    "playwright":             "^1.51.1"
+  },
+  "devDependencies": {
+    "typescript":             "^5.8.3",
+    "@types/node":            "^22.15.3",
+    "@types/react":           "^19.1.2",
+    "@types/react-dom":       "^19.1.2",
+    "tailwindcss":            "^4.2.2",
+    "@tailwindcss/postcss":   "^4.2.2",
+    "postcss":                "^8.5.3",
+    "eslint":                 "^9.25.1",
+    "eslint-config-next":     "^16.2.2",
+    "@eslint/eslintrc":       "^3.3.1"
+  }
+}
